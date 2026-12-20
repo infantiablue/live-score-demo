@@ -1,6 +1,6 @@
 # Live Score Demo
 
-A standalone live football scoreboard using [API-Football v3](https://www.api-football.com/documentation-v3). It does not depend on or modify the Techika website.
+A standalone live football scoreboard using [API-Football v3](https://www.api-football.com/documentation-v3). The [polling, SSE and WebSockets guide](https://truongphan.com/2026/08/29/polling-sse-websockets/) explains why this demo polls and how to choose an update interval.
 
 ## Run it
 
